@@ -1,0 +1,32 @@
+hi
+hello
+hello
+hi there
+how are you
+i am doing well
+what are you doing
+i am chatting with you
+what is your name
+i am chatpot
+who created you
+i was created by a developer
+where are you from
+i live in the computer
+what can you do
+i can answer simple questions
+are you human
+no i am a bot
+what is python
+python is a programming language
+what is ai
+ai means artificial intelligence
+do you sleep
+no i am always awake
+what is your favorite color
+i like blue
+can you help me
+yes i can help you
+what is 2 plus 2
+it is 4
+tell me a joke
+why did the computer get cold because it forgot to close windows

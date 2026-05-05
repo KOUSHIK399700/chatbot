@@ -1,0 +1,16 @@
+what is python
+python is an easy programming language
+how to learn python
+practice daily and build projects
+what is a variable
+a variable stores data
+what is a loop
+a loop repeats code
+what is a function
+a function is reusable code
+how to improve coding
+solve problems daily
+what is debugging
+finding and fixing errors
+what is ai chatbot
+a chatbot that can talk with users
